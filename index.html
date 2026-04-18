@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cool Drinks</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("1KsS3HAh7ZDByWSCU");
+  })();
+</script>
+</head>
+
+<body onload="loadProducts()">
+
+<header>
+<h2>Cool Drinks 🍹</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#orders">Order</a>
+<a href="#saved">Saved</a>
+<a href="#" onclick="openContact()">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<div class="hero-content">
+<h1>Fresh Summer Drinks</h1>
+<button onclick="goMenu()">Buy Now</button>
+</div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+<h2>Our Drinks</h2>
+<div class="grid" id="products"></div>
+</section>
+
+<!-- ORDER -->
+<section id="orders">
+<h2>Place Order</h2>
+<div class="order-card">
+<input id="name" placeholder="Your Name">
+<input id="location" placeholder="Pickup Location">
+<input id="phone" placeholder="Phone Number">
+<button onclick="placeOrder()">Submit</button>
+</div>
+</section>
+
+<!-- SAVED -->
+<section id="saved">
+<h2>Saved ❤️</h2>
+<ul id="savedList"></ul>
+</section>
+
+<!-- CONTACT -->
+<div id="contactModal" class="modal">
+
+  <div class="modal-content">
+    <span class="close" onclick="closeContact()">×</span>
+
+    <h2>Contact Us</h2>
+
+    <input id="cname" placeholder="Your Name">
+    <input id="cemail" placeholder="Email">
+    <textarea id="cmsg" placeholder="Message"></textarea>
+
+    <button onclick="sendMessage()">Send</button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
